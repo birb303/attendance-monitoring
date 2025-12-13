@@ -1,0 +1,49 @@
+body {
+  background-color: #f44e92;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-ceu {
+  position: absolute;
+  z-index: -10;
+  right: 0;
+  bottom: 0;
+  width: 60vw;
+  margin: 0;
+}
+
+img {
+  width: 200px;
+  margin-bottom: 46px;
+}
+
+.success-card {
+  background-color: #fff;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  border-radius: 15px;
+  padding: 40px 130px;
+}
+
+.success-card h1 {
+  text-align: center;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 58px;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+}
+
+.success-card p a {
+  text-decoration: none;
+  color: #3392d6;
+}
+
+.success-card p a:hover {
+  text-decoration: none;
+  color: #1d84ce;
+}

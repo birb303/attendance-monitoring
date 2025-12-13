@@ -1,0 +1,358 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  display: flex;
+}
+
+.bg-ceu {
+  /* width: 900px; */
+  position: absolute;
+  z-index: -10;
+  right: 0;
+  bottom: 0;
+  width: 60vw;
+  transform: scaleX(-1);
+}
+
+/* NAVIGATION */
+.logo {
+  width: 90px;
+  height: auto;
+  align-self: center;
+  padding: 28px 0 50px 0;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  min-width: 290px;
+  background-color: #f44e92;
+  height: 100%;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  position: fixed;
+}
+
+.nav-list {
+  list-style: none;
+}
+
+.nav-list a {
+  text-decoration: none;
+  padding: 24px 0;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-list form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 0;
+  cursor: pointer;
+}
+
+.nav-list form:hover {
+  background-color: #e93681;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+  padding-left: 8%;
+}
+
+.nav-list form:hover button {
+  background-color: #e93681;
+}
+
+.nav-list button {
+  border: none;
+  background-color: #f44e92;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.nav-list a:hover {
+  background-color: #e93681;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+  padding-left: 8%;
+}
+
+.svg {
+  width: 28px;
+  height: 28px;
+}
+
+.svg-logout,
+.svg-logout-blk,
+.svg-dashboard {
+  width: 24px;
+  height: 24px;
+}
+
+.students,
+.export,
+.register,
+.clear,
+.logout {
+  text-decoration: none;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+}
+
+.logout {
+  align-items: center;
+  margin-top: auto;
+  align-self: center;
+  font-family: "Montserrat";
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+/* .logout-absolute {
+  position: absolute;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #000;
+  right: 0;
+  top: 0;
+  padding: 30px 50px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+} */
+
+/* HEADER */
+.admin-header {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2em;
+  margin-top: 24px;
+}
+
+header p {
+  font-size: 28px;
+  font-weight: lighter;
+}
+
+header h1,
+p {
+  margin-left: 50px;
+}
+
+/* MAIN */
+main {
+  margin-left: 300px;
+  overflow-y: auto;
+  width: calc(100% - 300px);
+}
+
+.bg-ceu {
+  /* width: 900px; */
+  position: absolute;
+  z-index: -10;
+  right: 0;
+  bottom: 0;
+  width: 60vw;
+  transform: scaleX(-1);
+  opacity: 60%;
+}
+
+main section h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2em;
+  color: #f44e92;
+  margin-top: 40px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.table-container {
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  table-layout: fixed;
+  width: 900px;
+  border-collapse: collapse;
+  font-size: 16px;
+  opacity: 85%;
+}
+
+th {
+  font-size: 18px;
+}
+
+th,
+td {
+  padding: 8px 16px;
+  text-align: left;
+  /* border-right: 0.5px solid #fff; */
+}
+
+thead th {
+  background-color: #f44e92;
+  color: #fff;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #f8f9fa;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8e2eb;
+}
+
+@media screen and (max-width: 1080px) {
+  .logo {
+    height: auto;
+    padding-left: 20px;
+  }
+
+  body {
+    flex-direction: column;
+  }
+
+  nav {
+    position: relative;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 160px;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .nav-list {
+    display: flex;
+    gap: 20px;
+    row-gap: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 16px;
+  }
+
+  .nav-list a {
+    text-decoration: none;
+    padding: 24px 0 24px 0;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: none;
+  }
+
+  .nav-list form:hover,
+  .nav-list a:hover,
+  .nav-list button:hover button {
+    background-color: none;
+    box-shadow: none;
+    transform: none;
+    padding-left: 0;
+    border-radius: 30px;
+  }
+
+  nav .logout {
+    padding-right: 20px;
+    margin: 0;
+  }
+
+  .student-header {
+    font-family: "Montserrat", sans-serif;
+    font-size: 2rem;
+    margin: 20px 10px;
+    text-align: center;
+    padding-top: 170px;
+  }
+  section h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    color: #f44e92;
+    margin: 20px 10px;
+    text-align: center;
+  }
+
+  main {
+    width: 100%;
+    margin: 0;
+    overflow-x: scroll;
+    display: inline-block;
+  }
+
+  table {
+    width: 800px;
+    table-layout: auto;
+    overflow-y: auto;
+    scrollbar-width: none;
+    margin: 0 auto;
+  }
+
+  .table-container {
+    width: 100%;
+    overflow-x: auto;
+    display: block;
+    margin: 0 auto;
+    padding-top: 3%;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  body {
+    flex-direction: column;
+  }
+
+  .logo {
+    padding: 24px 0;
+  }
+
+  nav {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    border-right: none;
+    overflow-y: auto;
+    scrollbar-width: none;
+    border-bottom: 4px solid #2c296e;
+    flex-direction: column;
+  }
+
+  .nav-list {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 0;
+  }
+
+  nav .logout {
+    margin: 0;
+    padding-top: 24px;
+    padding-right: 0;
+    padding-bottom: 16px;
+  }
+
+  .admin-header {
+    margin: 20px 10px;
+    padding-top: 0px;
+    text-align: center;
+  }
+
+  header p {
+    margin-left: 36px;
+  }
+
+  table {
+    margin: 0 24px;
+  }
+}
