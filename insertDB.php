@@ -12,7 +12,7 @@
         $year_section = $_POST['year_section'];
 
         // Prepare and execute the insert statement using mysqli
-		$stmt = $mysqli->prepare("INSERT INTO ipt_db.student_tbl (UID, SID, fname, lname, year_section) VALUES (?, ?, ?, ?, ?)");
+		$stmt = $mysqli->prepare("INSERT INTO student_tbl (UID, SID, fname, lname, year_section) VALUES (?, ?, ?, ?, ?)");
 
         if ($stmt) {
             $stmt->bind_param("sssss", $UID, $SID, $fname, $lname, $year_section);
