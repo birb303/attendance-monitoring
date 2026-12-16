@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="css/user.css">
+<style>.demo-notice{position:fixed;right:16px;bottom:16px;z-index:9999;max-width:340px;padding:10px 14px;border-radius:8px;background:rgba(42,42,42,.92);color:#fff;font:13px/1.4 sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2)}.demo-notice a{color:#fff;text-decoration:underline}</style></head>
+<body>
+    <nav>
+        <img class="logo" src="img/Logo.png" alt="ceu logo">
+        <ul class="nav-list">
+            <li>
+                <form action="attendance.pdf" method="get">
+                    <button type="submit" name="submit" class="export">
+                        <img class="svg" src="img/download.svg" alt="export"> Export PDF
+                    </button>
+                </form>
+            </li>
+            <li>
+                <a class="export" href="attendance.xls">
+                    <img class="svg" src="img/download.svg" alt="export"> Export Excel
+                </a>
+            </li>
+        </ul>
+        <a class="logout" href="index.html">
+            <img class="svg-logout" src="img/logout.svg" alt="logout"> Logout
+        </a>
+    </nav>
+
+    <main>
+        <header>
+            <h1>USER - STUDENT MONITORING SYSTEM</h1>
+                            <p>Welcome, demo-user</p>
+                    </header>
+        <section>
+            <h1>Attendance Records</h1>
+            <div class="table-container">
+                <table id="attendanceTable">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Year & Section</th>
+                            <th>Status</th>
+                            <th>Time</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Rows populated by AJAX will go here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="js/fetchAttendance.js"></script>
+<div class="demo-notice" role="note">Static demo by <a href="https://birb303.github.io/jgarcia/" target="_blank" rel="noopener noreferrer">Jairo Garcia</a> with made-up data. The PHP back end is not running, so nothing is saved. <a href="https://github.com/birb303/attendance-monitoring" target="_blank" rel="noopener noreferrer">View the code</a></div></body>
+</html>

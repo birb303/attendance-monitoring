@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students</title>
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="css/student-data.css">
+    <link rel="stylesheet" href="css/delete-modal.css">
+<style>.demo-notice{position:fixed;right:16px;bottom:16px;z-index:9999;max-width:340px;padding:10px 14px;border-radius:8px;background:rgba(42,42,42,.92);color:#fff;font:13px/1.4 sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2)}.demo-notice a{color:#fff;text-decoration:underline}</style></head>
+<body>
+    <nav>
+        <img class="logo" src="img/Logo.png" alt="ceu logo">
+        <ul class="nav-list">
+            <li>
+                <a class="export" href="adminhome.html">
+                    <img class="svg-dashboard" src="img/table.svg" alt="export"> Dashboard
+                </a>
+            </li>
+            <li>
+                <a class="students" href="studentData.html">
+                    <img class="svg" src="img/student.svg" alt="user"> Students  
+                </a>
+            </li>
+            <li>
+                <a class="register" href="registration.html">
+                    <img class="svg" src="img/user.svg" alt="user"> Registration
+                </a>
+            </li>
+        </ul>
+        <a class="logout" href="index.html">
+            <img class="svg-logout" src="img/logout.svg" alt="logout"> Logout
+        </a>
+    </nav>
+
+    <main>
+        <header >
+            <h1 class="student-header">REGISTERED STUDENTS</h1>
+        </header>
+        <section>
+            <h3>Student Data</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>UID</th>
+                            <th>Student ID</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Course, Year, & Section</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>A1B2C3D4</td><td>2024001</td><td>Ana</td><td>Reyes</td><td>BSIT 3A</td><td><a class="btn btn-success" href="studentEdit-A1B2C3D4.html">Edit</a> <button class="btn btn-danger delete-btn" data-uid="A1B2C3D4">Delete</button></td></tr><tr><td>E5F6A7B8</td><td>2024005</td><td>Bea</td><td>Mendoza</td><td>BSIT 3B</td><td><a class="btn btn-success" href="studentEdit-E5F6A7B8.html">Edit</a> <button class="btn btn-danger delete-btn" data-uid="E5F6A7B8">Delete</button></td></tr><tr><td>C3D4E5F6</td><td>2024003</td><td>Lea</td><td>Cruz</td><td>BSIT 3A</td><td><a class="btn btn-success" href="studentEdit-C3D4E5F6.html">Edit</a> <button class="btn btn-danger delete-btn" data-uid="C3D4E5F6">Delete</button></td></tr><tr><td>B2C3D4E5</td><td>2024002</td><td>Marco</td><td>Santos</td><td>BSIT 3A</td><td><a class="btn btn-success" href="studentEdit-B2C3D4E5.html">Edit</a> <button class="btn btn-danger delete-btn" data-uid="B2C3D4E5">Delete</button></td></tr><tr><td>F6A7B8C9</td><td>2024006</td><td>Nico</td><td>Villanueva</td><td>BSIT 3B</td><td><a class="btn btn-success" href="studentEdit-F6A7B8C9.html">Edit</a> <button class="btn btn-danger delete-btn" data-uid="F6A7B8C9">Delete</button></td></tr><tr><td>D4E5F6A7</td><td>2024004</td><td>Paolo</td><td>Dela Rosa</td><td>BSIT 3B</td><td><a class="btn btn-success" href="studentEdit-D4E5F6A7.html">Edit</a> <button class="btn btn-danger delete-btn" data-uid="D4E5F6A7">Delete</button></td></tr>                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <!-- Modal for Delete Student-->
+    <div id="deleteModal" class="modal">
+        <div class="modal-content">
+            <h3>Confirm Delete</h3>
+            <p>Are you sure you want to delete this student?</p>
+            <form id="deleteForm" action="studentData.html" method="get">
+                <input type="hidden" name="UID" id="modalUID">
+                <button type="submit" class="btn btn-yes">Yes</button>
+                <button type="button" class="btn btn-no" id="closeModal">No</button>
+            </form>
+        </div>
+    </div>
+<script src="js/studentDelete.js"></script>
+<div class="demo-notice" role="note">Static demo by <a href="https://birb303.github.io/jgarcia/" target="_blank" rel="noopener noreferrer">Jairo Garcia</a> with made-up data. The PHP back end is not running, so nothing is saved. <a href="https://github.com/birb303/attendance-monitoring" target="_blank" rel="noopener noreferrer">View the code</a></div></body>
+</html>

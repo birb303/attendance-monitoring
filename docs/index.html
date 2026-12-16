@@ -1,0 +1,26 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Monitoring</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/login.css">
+<style>.demo-notice{position:fixed;right:16px;bottom:16px;z-index:9999;max-width:340px;padding:10px 14px;border-radius:8px;background:rgba(42,42,42,.92);color:#fff;font:13px/1.4 sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2)}.demo-notice a{color:#fff;text-decoration:underline}</style></head>
+<body>
+    <div class="login-card">
+        <h1>Login Page</h1>
+                    <p class="validation">Enter your Credentials</p>
+                <form class="login-form" action="#" method="get">
+            <input type="text" name="username" id="username" placeholder="username"
+                value="">
+            <input type="password" name="password" id="password" placeholder="password">        
+            <button type="submit">Log in</button>         
+            <p>Don’t have an account?<a href="signup.html"> Sign up</a></p>
+        </form><p style="text-align:center;font:14px sans-serif;margin-top:8px">Demo: enter <b>demo-admin</b> or <b>demo-user</b> with any password.</p>
+    </div>
+    <img class="bg-ceu" src="img/bg-ceu-3.png" alt="ceu background">
+<div class="demo-notice" role="note">Static demo by <a href="https://birb303.github.io/jgarcia/" target="_blank" rel="noopener noreferrer">Jairo Garcia</a> with made-up data. The PHP back end is not running, so nothing is saved. <a href="https://github.com/birb303/attendance-monitoring" target="_blank" rel="noopener noreferrer">View the code</a></div><script>document.querySelector('.login-form').addEventListener('submit',function(e){e.preventDefault();var u=document.getElementById('username').value.toLowerCase();location.href=u.indexOf('user')>-1?'userhome.html':'adminhome.html';});</script></body>
+</html>

@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - STUDENT MONITORING SYSTEM</title>
+    <link rel="stylesheet" href="css/admin.css"> 
+    <link rel="stylesheet" href="css/styles.css"> 
+<style>.demo-notice{position:fixed;right:16px;bottom:16px;z-index:9999;max-width:340px;padding:10px 14px;border-radius:8px;background:rgba(42,42,42,.92);color:#fff;font:13px/1.4 sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2)}.demo-notice a{color:#fff;text-decoration:underline}</style></head>
+<body>
+
+    <nav>
+        <img class="logo" src="img/Logo.png" alt="ceu logo">
+        <ul class="nav-list">
+            <li>
+                <a class="export" href="adminhome.html">
+                    <img class="svg-dashboard" src="img/table.svg" alt="export"> Dashboard
+                </a>
+            </li>
+            <li>
+                <a class="students" href="studentData.html">
+                    <img class="svg" src="img/student.svg" alt="user"> Students  
+                </a>
+            </li>
+            <li>
+                <a class="register" href="registration.html">
+                    <img class="svg" src="img/user.svg" alt="user"> Registration
+                </a>
+            </li>
+            <li>
+                <form action="attendance.pdf" method="get">
+                    <button type="submit" name="submit" class="export">
+                        <img class="svg" src="img/download.svg" alt="export"> Export PDF
+                    </button>
+                </form>
+            </li>
+            <li>
+                <a class="export" href="attendance.xls">
+                    <img class="svg" src="img/download.svg" alt="export"> Export Excel
+                </a>
+            </li>
+            <li>
+                <a class="clear" href="javascript:void(0);" onclick="clearAttendanceTable()">
+                    <img class="svg" src="img/warning.svg" alt="clear"> Clear table
+                </a>
+            </li>
+        </ul>
+        <a class="logout" href="index.html">Logout
+                <img class="svg-logout-blk" src="img/logout.svg" alt="logout"> 
+        </a> 
+    </nav>
+
+    <main>
+        <header>
+            <h1 class="admin-header">ADMIN - STUDENT MONITORING SYSTEM</h1>
+            <p>Hi there, demo-admin!</p>   
+        </header>
+        <section>
+            <h1>Attendance Records</h1>
+            <div class="table-container">
+                <table id="attendanceTable">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Course, Year, & Section</th>
+                            <th>Status</th>
+                            <th>Time</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Rows populated by AJAX will go here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <img class="bg-ceu" src="img/bg-ceu-w.png" alt="ceu background">
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/fetchAttendance.js"></script>
+    <script src="js/clearAttendance.js"></script>
+<div class="demo-notice" role="note">Static demo by <a href="https://birb303.github.io/jgarcia/" target="_blank" rel="noopener noreferrer">Jairo Garcia</a> with made-up data. The PHP back end is not running, so nothing is saved. <a href="https://github.com/birb303/attendance-monitoring" target="_blank" rel="noopener noreferrer">View the code</a></div></body>
+</html>
+
+
+<!-- focus on Name, Student No., Yr&Sec, Time In & Time Out, Prof, Subject, -> Generate Report -->
+
+<!-- Add features if my time pa Add and Delete students. -->

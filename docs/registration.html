@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Registration Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/registration.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- Add jQuery -->
+  <style>.demo-notice{position:fixed;right:16px;bottom:16px;z-index:9999;max-width:340px;padding:10px 14px;border-radius:8px;background:rgba(42,42,42,.92);color:#fff;font:13px/1.4 sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2)}.demo-notice a{color:#fff;text-decoration:underline}</style></head>
+  <body>
+    <nav>
+        <img class="logo" src="img/Logo.png" alt="ceu logo">
+        <ul class="nav-list">
+            <li>
+                <a class="export" href="adminhome.html">
+                    <img class="svg-dashboard" src="img/table-pink.svg" alt="export"> Dashboard
+                </a>
+            </li>
+            <li>
+                <a class="students" href="studentData.html">
+                    <img class="svg" src="img/student-pink.svg" alt="user"> Students  
+                </a>
+            </li>
+            <li>
+              <a class="register" href="registration.html">
+                <img class="svg" src="img/user-pink.svg" alt="user"> Registration
+              </a>
+            </li>
+        </ul>
+        <a class="logout" href="index.html">
+            Logout
+            <img class="svg-logout" src="img/logout-pink.svg" alt="logout"> 
+        </a>
+    </nav>
+
+    <section class="wrapper">
+      <form action="studentData.html" method="get"> <!-- Corrected action attribute -->
+        <h1>Student Registration</h1>
+        <div class="input-field">
+            <textarea name="UID" id="getUID" placeholder="please tag your card" rows="1" cols="7" required></textarea>
+        </div>
+
+        <div class="input-box">
+          <div class="input-field">
+            <input type="text" name="SID" placeholder="student id" required />
+          </div>
+          <div class="input-field">
+            <input type="text" name="fname" placeholder="first name" required />
+          </div>
+          <div div class="input-field">
+            <input type="text" name="lname" placeholder="last name" required />
+          </div>
+          <div class="input-field">
+            <input type="text" name="year_section" placeholder="year & section" required />
+          </div> 
+        </div>
+        <button type="submit" class="btn">Register</button>
+      </form>
+    </section>
+    <script>
+        $(document).ready(function() {
+            // Load UID from UIDContainer.html and update every 500 ms
+            $("#getUID").load("UIDContainer.html");
+            setInterval(function() {
+                $("#getUID").load("UIDContainer.html");
+            }, 500);
+        });
+    </script>
+  <div class="demo-notice" role="note">Static demo by <a href="https://birb303.github.io/jgarcia/" target="_blank" rel="noopener noreferrer">Jairo Garcia</a> with made-up data. The PHP back end is not running, so nothing is saved. <a href="https://github.com/birb303/attendance-monitoring" target="_blank" rel="noopener noreferrer">View the code</a></div></body>
+</html>
