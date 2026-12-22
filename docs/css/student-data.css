@@ -35,14 +35,11 @@ nav {
   justify-content: center;
   align-items: center;
   gap: 8px;
-  transition: transform 0.8s ease, background-color 0.3s ease;
+  transition: background-color 0.2s ease;
 }
 
 .nav-list a:hover {
   background-color: #e93681;
-  transform: scale(1.05);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
-  padding-left: 8%;
 }
 
 .svg {

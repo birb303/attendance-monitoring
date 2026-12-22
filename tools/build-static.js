@@ -39,7 +39,7 @@ const write = (f, d) => { fs.mkdirSync(path.dirname(path.join(OUT, f)), { recurs
   const get = async (r, p) => { const res = await r.get(BASE + p); if (!res.ok()) throw new Error(p + ' ' + res.status()); return res; };
 
   const loginJs = `<script>document.querySelector('.login-form').addEventListener('submit',function(e){e.preventDefault();var u=document.getElementById('username').value.toLowerCase();location.href=u.indexOf('user')>-1?'userhome.html':'adminhome.html';});</script>`;
-  const loginHint = `<p style="text-align:center;font:14px sans-serif;margin-top:8px">Demo: enter <b>demo-admin</b> or <b>demo-user</b> with any password.</p>`;
+  const loginHint = `<p style="max-width:300px;text-align:center;font:14px sans-serif;margin-top:8px">Demo: enter <b>demo-admin</b> or <b>demo-user</b> with any password.</p>`;
   let lp = await (await get(admin, 'login.php')).text();
   lp = lp.replace('</form>', '</form>' + loginHint);
   write('index.html', finish(lp, loginJs));

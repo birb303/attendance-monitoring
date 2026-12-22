@@ -36,18 +36,7 @@ nav {
   justify-content: center;
   align-items: center;
   gap: 8px;
-}
-
-.nav-list form {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 24px 0;
-  cursor: pointer;
-}
-
-.nav-list form:hover {
-  background-color: #e93681;
+  transition: background-color 0.2s ease;
 }
 
 .nav-list form:hover button {
@@ -55,6 +44,8 @@ nav {
 }
 
 .nav-list button {
+  width: 100%;
+  padding: 24px 0;
   border: none;
   background-color: #f44e92;
   display: flex;
@@ -64,6 +55,7 @@ nav {
   font-size: 16px;
   gap: 8px;
   cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
 .nav-list a:hover {
