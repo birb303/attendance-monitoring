@@ -4,7 +4,7 @@ const { chromium } = require('C:/Users/My PC/Documents/WEBSITE DEVELOPMENT/coffe
 const fs = require('fs'), path = require('path');
 const SRC = process.argv[2], OUT = process.argv[3], BASE = 'http://127.0.0.1:5530/';
 const UIDS = ['A1B2C3D4','B2C3D4E5','C3D4E5F6','D4E5F6A7','E5F6A7B8','F6A7B8C9'];
-const NOTICE = `<div class="demo-notice" role="note">Static demo by <a href="https://birb303.github.io/jgarcia/" target="_blank" rel="noopener noreferrer">Jairo Garcia</a> with made-up data. The PHP back end is not running, so nothing is saved. <a href="https://github.com/birb303/attendance-monitoring" target="_blank" rel="noopener noreferrer">View the code</a></div>`;
+const NOTICE = `<div class="demo-notice" role="note">Static demo by <a href="https://jairogarcia.vercel.app/" target="_blank" rel="noopener noreferrer">Jairo Garcia</a> with made-up data. The PHP back end is not running, so nothing is saved. <a href="https://github.com/birb303/attendance-monitoring" target="_blank" rel="noopener noreferrer">View the code</a></div>`;
 const NOTICE_CSS = `<style>.demo-notice{position:fixed;right:16px;bottom:16px;z-index:9999;max-width:340px;padding:10px 14px;border-radius:8px;background:rgba(42,42,42,.92);color:#fff;font:13px/1.4 sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2)}.demo-notice a{color:#fff;text-decoration:underline}</style>`;
 
 function rewrite(h) {
